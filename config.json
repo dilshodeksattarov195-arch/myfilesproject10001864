@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "cartdalidate",
+        "uuid": 10087968,
+        "checksum": "kg5mr"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
